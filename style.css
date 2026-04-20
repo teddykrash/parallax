@@ -1,0 +1,231 @@
+ @charset "UTF-8";
+/* Plugin: jQuery Parallax Version 1.1.3 Author: Ian Lunn Author URL: http://www.ianlunn.co.uk/ Plugin URL: http://www.ianlunn.co.uk/plugins/jquery-parallax/ License: http://creativecommons.org/licenses/by-sa/3.0/ (Attribution Share Alike). Please attribute work to Ian Lunn simply by leaving these comments in the source code or if you'd prefer, place a link on your website to http://www.ianlunn.co.uk/ */
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Orbitron:wght@400;700&display=swap');
+body{
+	margin: 0;
+	padding: 0;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+#nav{
+	list-style: none;
+	position: fixed;
+	top: 40px;
+	right: 50px;
+	z-index: 9999;
+}
+#nav img{
+	width: 50px;
+}
+#nav li{
+	margin: 0 0 15px 0;	
+}
+#nav li a img {
+  transition: all 0.3s ease-in-out; 
+  filter: drop-shadow(0 0 2px rgba(0, 255, 255, 0.2));
+}
+
+#nav li a:hover img {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 10px #00ffff) drop-shadow(0 0 20px rgba(0, 255, 255, 0.6));
+}
+#screen1_bg {
+	background:url(images/extrabg.jpg) top center no-repeat fixed;
+	height: 1000px;
+}
+#screen1_bg {
+  position: relative; 
+  background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.9) 100%), url('images/extrabg.jpg') top center no-repeat fixed;
+  background-size: cover;
+  height: 1000px;
+  overflow: hidden;
+}
+.screen1_element_logo {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+.screen1_element_logo img {
+  width: 20%; 
+  height: auto;
+  filter: drop-shadow(0 0 15px rgba(0,0,0,0.8));
+}
+.screen1_content {
+  position: absolute;
+  top: 60%; 
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 100%;
+  z-index: 5;
+}
+.dramatic-heading {
+  font-family: 'Black Ops One', cursive;
+  font-size: 3.5rem;
+  color: #ffffff;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow: 0 0 20px rgba(0,0,0,0.9);
+}
+.mission-brief {
+  background: rgba(0, 0, 0, 0.75); 
+  border: 2px solid #333;
+  border-left: 5px solid #00ffff;
+  padding: 30px;
+  width: 650px;
+  margin: 0 auto;
+  color: #ffffff; 
+  font-family: 'Orbitron', sans-serif;
+  line-height: 1.8;
+  text-align: left;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.7);
+}
+#screen2_bg {
+    position: relative;
+    background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.9) 100%), url('images/screen2_bg.jpg') top center no-repeat fixed;
+    background-size: cover;
+    height: 1000px;
+    width: 100%;
+    overflow: hidden;
+}
+.weapon-class-one, .weapon-class-two, .weapon-class-three {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.weapon-class-one {
+    background-image: url('images/weapon2.png');
+    width: 550px;
+    height: 1000px;
+    left: 5%;
+    /* top: 100px; */
+    z-index: 201;
+    /* margin-bottom: 200px; */
+}
+
+.weapon-class-three{
+    background-image: url('images/weapon3.png');
+    width: 350px;
+    height:1000px;
+    left: 20%;
+    top: 200px;
+    z-index: 202;
+}
+.weapon-class-two {
+    background-image: url('images/weapon4.png');
+    width: 450px;
+    height: 1000px;
+    left: 5%;
+    top: 300px;
+    z-index: 203;
+}
+.screen2_heading {
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 300;
+}
+.screen2_description {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45%;
+    z-index: 300;
+}
+#screen3_bg {
+    position: relative;
+    background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.9) 100%), url('images/screen3_bg.jpg') top center no-repeat fixed;
+    background-size: cover;
+    height: 1000px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.screen3_operator, 
+.screen3_operator2, 
+.screen3_operator3 {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 1000px;
+    width: 30%;
+    z-index: 10;
+}
+
+.screen3_operator  { 
+    background-image: url('images/operator.png'); 
+    left: 5%; 
+}
+.screen3_operator2 { 
+    background-image: url('images/operator2.png'); 
+    left: 35%; 
+}
+.screen3_operator3 { 
+    background-image: url('images/operator3.png'); 
+    left: 65%; 
+}
+
+.screen3_text {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    text-align: center;
+    z-index: 20;
+}
+
+.screen3_text{
+  text-align: center;
+}
+
+#screen4_bg {
+  position: relative;
+  background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.9) 100%), url(images/extrabg2.webp) no-repeat fixed center center;
+  background-size: cover;
+  height: 1000px;
+  overflow: hidden;
+}
+.screen4_socialicons {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.social-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+.social-wrapper img {
+    width: 60px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+.social-wrapper a:hover img {
+    transform: scale(1.2) translateY(-10px);
+    filter: drop-shadow(0 0 15px #00ffff);
+}
+
+.screen4_socialicons p {
+    font-family: 'Orbitron', sans-serif;
+    color: #ffffff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}

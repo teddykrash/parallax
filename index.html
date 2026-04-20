@@ -1,0 +1,129 @@
+<!doctype html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>OPERATION: GHOST PROTOCOL</title>
+	<link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+	<ul id="nav">
+		<li><a href="#screen1_bg"><img src="images/nav1.png" alt="MainLink" /></a></li>
+		<li><a href="#screen2_bg"><img src="images/nav2.png" alt="MainLink 2" /></a></li>
+		<li><a href="#screen3_bg"><img src="images/nav3.png" alt="MainLink 3" /></a></li>
+		<li><a href="#screen4_bg"><img src="images/nav1.png" alt="MainLink 4" /></a></li>
+	</ul>
+
+	<section id="screen1_bg">
+
+		<div class="screen1_element_logo">
+			<img src="images/screen1_logo.png" alt="COD Logo">
+		</div>
+
+		<div class="screen1_content">
+			<h1 class="dramatic-heading">OPERATION: GHOST PROTOCOL</h1>
+			<p class="mission-brief">
+				Deploy into the ultimate combat experience. Customize your loadout with high-tier weaponry,
+				master the warzone across diverse maps, and execute tactical maneuvers in high-stakes
+				missions. Your mission begins now.
+			</p>
+		</div>
+
+	</section>
+
+<section id="screen2_bg">
+    <div class="container">
+        
+        <div class="weapon-class-one"></div> 
+		<div class="weapon-class-two"></div>  
+		<div class="weapon-class-three"></div>
+ 
+		<div class="screen2_heading">
+			<h2 class="dramatic-heading">SELECT YOUR ARSENAL</h2>
+		</div>
+ 
+		<div class="screen2_description">
+            <p class="mission-brief">
+                In the heat of battle, your equipment is your lifeline. Every loadout decision can mean the difference between extraction and elimination. Choose from three elite weapon classes to match your combat style. Assault Rifles deliver devastating mid-range firepower with pinpoint accuracy, built for operators who push forward and hold the line under pressure. Submachine Guns are engineered for close-quarters chaos — lightweight, fast-handling, and lethal in tight corridors and urban environments where every millisecond counts. Marksman Rifles reward patience and precision, giving long-range specialists the stopping power to neutralize targets from across the map before they even know you're there. Pair your primary with experimental tactical gear including flash grenades, proximity mines, and recon drones, then fine-tune your optics for any engagement range. Every gram of equipment counts when you're operating behind enemy lines.
+            </p>
+        </div>
+        
+    </div>
+</section>
+
+<section id="screen3_bg">
+    <div class="screen3_operator"></div>
+	<div class="screen3_operator2"></div> 
+	<div class="screen3_operator3"></div> 
+    <div class="screen3_text">
+        <h2 class="dramatic-heading">CHOOSE YOUR OPERATOR</h2>
+        <p class="mission-brief">Select your specialist for the upcoming drop. Each operator brings unique tactical advantages to the field.</p>
+    </div>
+</section>
+
+<section id="screen4_bg">
+    <div class="screen4_socialicons">
+        <div class="social-wrapper">
+            <a href="https://twitter.com" target="_blank"><img src="images/twitter_icon.png" alt="Twitter"></a>
+            <a href="https://facebook.com" target="_blank"><img src="images/facebook_icon.png" alt="Facebook"></a>
+            <a href="https://instagram.com" target="_blank"><img src="images/instagram_icon.png" alt="Instagram"></a>
+            <a href="https://youtube.com" target="_blank"><img src="images/youtube_icon.png" alt="YouTube"></a>
+        </div>
+        <p>Copyright &copy; 2026 All Rights Reserved</p>
+    </div>
+</section>
+	<audio src="audio/audio.mp3" autoplay loop>
+    Your browser does not support the audio element.
+	</audio>
+
+	<script src="http://code.jquery.com/jquery-3.3.1.min.js"
+		integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
+
+	<script type="text/javascript" src="scripts/jquery.parallax-1.1.3.js"></script>
+
+	<script type="text/javascript" src="scripts/jquery.localscroll-1.2.7-min.js"></script>
+
+	<script src="scripts/smoothscroll.js"></script>
+
+	<script type="text/javascript">
+		$(document).ready(function () {
+			const warzoneAudio = document.querySelector('audio');
+    		warzoneAudio.volume = 0.2; 
+    		document.addEventListener('click', () => {
+        	warzoneAudio.play();
+    		}, { once: true });
+
+			$('#nav').localScroll(800);
+
+			//.parallax(xPosition, speedFactor) options:
+
+			//xPosition - Horizontal position of the element
+
+			//inertia - speed to move relative to vertical scroll. Example: 0.1 is one tenth the speed of scrolling, 2 is twice the speed of scrolling
+
+			// Background moves slowly
+			$('#screen1_bg').parallax("50%", 0.1);
+			$('#screen2_bg').parallax("50%", 0.1);
+			$('#screen3_bg').parallax("50%", 0.1);
+
+
+			$('.weapon-class-one').parallax("50%", 0.3); 
+			$('.weapon-class-three').parallax("50%", 1); 
+			$('.weapon-class-two').parallax("50%", 2);
+
+			$('.screen3_operator').parallax("50%", 1);
+			$('.screen3_operator2').parallax("50%", 3);
+			$('.screen3_operator3').parallax("50%", 1);
+
+
+			$('#screen4_bg').parallax("50%", 0.3);
+			// $('#screen4_socialicons').parallax("50%", 9);
+
+		})
+	</script>
+
+</body>
+
+</html>
